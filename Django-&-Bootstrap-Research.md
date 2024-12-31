@@ -15,7 +15,7 @@ Bootstrap focuses on the front end (layout and design).
 Django's templating system easily includes Bootstrap components like forms, buttons, and models.
 
 5. Form Customization
--Django's forms can be styled easily with Bootstrap classes, creating consistent, user-friendly forms.
+- Django's forms can be styled easily with Bootstrap classes, creating consistent, user-friendly forms.
 
 6. Scalable and Maintainable
-This combination allows for a clear separation of backend logic and frontend presentation, making it easier to scale and maintain your project.
+- This combination allows for a clear separation of backend logic and frontend presentation, making it easier to scale and maintain your project.
